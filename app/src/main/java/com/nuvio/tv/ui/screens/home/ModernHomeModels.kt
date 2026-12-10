@@ -352,7 +352,8 @@ internal fun buildCatalogItem(
     strTypeSeries: String = "",
     showFullReleaseDate: Boolean = true,
     showImdbRatings: Boolean = true,
-    previousCachedItem: ModernCarouselItem? = null
+    previousCachedItem: ModernCarouselItem? = null,
+    runtimeUnits: com.nuvio.tv.ui.util.RuntimeUnits = com.nuvio.tv.ui.util.RuntimeUnits.English
 ): ModernCarouselItem {
     // Carry forward the frozen URLs from the previous cache entry so that
     // TMDB enrichment never changes the image shown on landscape cards,
@@ -380,7 +381,7 @@ internal fun buildCatalogItem(
         },
         isSeries = isSeriesType(item.apiType),
         yearText = extractYearText(item.type, item.releaseInfo, item.released, showFullReleaseDate),
-        runtimeText = formatHeroRuntime(item.runtime),
+        runtimeText = formatHeroRuntime(item.runtime, runtimeUnits),
         imdbText = item.imdbRating
             ?.let { String.format("%.1f", it) },
         ageRatingText = item.ageRating,

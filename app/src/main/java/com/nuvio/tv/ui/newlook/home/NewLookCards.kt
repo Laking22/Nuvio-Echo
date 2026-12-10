@@ -648,12 +648,8 @@ internal fun RatingBadge(imdb: Boolean) {
     )
 }
 
-internal fun formatRuntime(minutes: Int?): String? {
-    if (minutes == null || minutes <= 0) return null
-    val h = minutes / 60
-    val m = minutes % 60
-    return if (h > 0) "${h}h ${m}m" else "${m}m"
-}
+internal fun formatRuntime(minutes: Int?, units: com.nuvio.tv.ui.util.RuntimeUnits = com.nuvio.tv.ui.util.RuntimeUnits.English): String? =
+    minutes?.let { units.format(it) }
 
 /**
  * A collection folder. Highlighted, it takes the highlighted card size with the folder's logo (or title)

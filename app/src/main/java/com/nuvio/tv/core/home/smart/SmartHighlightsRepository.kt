@@ -132,7 +132,8 @@ class SmartHighlightsRepository @Inject constructor(
                 .map { BuiltInRanking.Seed(it.id, it.type, it.name, it.listedAt) }
             val ratings = withTimeoutOrNull(5_000) { titleRatingsStore.current() } ?: com.nuvio.tv.data.local.TitleRatings()
             val newSignature = listOf(
-                profileId, language, today, settings.enrichment, settings.smartHighlightAiNames, traktOn, mdbListOn,
+                profileId, language, java.util.Locale.getDefault().toLanguageTag(), today, settings.enrichment,
+                settings.smartHighlightAiNames, traktOn, mdbListOn,
                 settings.blockedHighlights.sorted(), settings.snoozedHighlights.sorted(),
                 settings.enrichmentExclusions.sorted(), seeds.joinToString(",") { it.id }, saved.joinToString(",") { it.id }, ratings.signature
             ).joinToString("|")
@@ -211,7 +212,11 @@ class SmartHighlightsRepository @Inject constructor(
                 _rows.value = picked.map { (theme, items) -> SmartHighlightRow(theme.id, theme.title, theme.title, false, items) }
             }
             _firstLoadDone.value = true
-            val reviews = classifier.review(picked, settings.smartHighlightAiNames)
+            // AI-written names only in English: HighlightNameFilter knows English swearing and reads letters a-z, so a
+            // name in another language (or script) couldn't be checked or told apart from another when blocked.
+            // Other languages show the built-in names, translated.
+            val aiNames = settings.smartHighlightAiNames && java.util.Locale.getDefault().language == "en"
+            val reviews = classifier.review(picked, aiNames)
             val blockedNames = settings.blockedHighlights
                 .filter { it.startsWith(com.nuvio.tv.data.local.BetaPerformanceSettings.SMART_NAME_PREFIX) }
                 .map { it.removePrefix(com.nuvio.tv.data.local.BetaPerformanceSettings.SMART_NAME_PREFIX) }
@@ -223,7 +228,7 @@ class SmartHighlightsRepository @Inject constructor(
                 // Gemini's cut only when it leaves a full row; otherwise TMDB's order.
                 val shown = if (reviewed.size >= SmartHighlightPlanner.MIN_ITEMS) reviewed else items
                 val aiName = review?.name
-                    ?.takeIf { settings.smartHighlightAiNames && HighlightNameFilter.isAcceptable(it, blockedNames) }
+                    ?.takeIf { aiNames && HighlightNameFilter.isAcceptable(it, blockedNames) }
                 if (review?.name != null && aiName == null) Log.i(TAG, "AI name for ${theme.id} rejected by the filter")
                 SmartHighlightRow(
                     themeId = theme.id,

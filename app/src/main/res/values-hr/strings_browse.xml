@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_genres">Žanrovi</string>
+    <string name="browse_genres_title">Žanrovi</string>
+    <string name="browse_genre_action">Akcija</string>
+    <string name="browse_genre_adventure">Avantura</string>
+    <string name="browse_genre_animation">Animacija</string>
+    <string name="browse_genre_comedy">Komedija</string>
+    <string name="browse_genre_crime">Krimić</string>
+    <string name="browse_genre_documentary">Dokumentarac</string>
+    <string name="browse_genre_drama">Drama</string>
+    <string name="browse_genre_family">Obiteljski</string>
+</resources>

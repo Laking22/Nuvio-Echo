@@ -2,6 +2,8 @@
 
 package com.nuvio.tv.ui.screens.detail
 
+import com.nuvio.tv.ui.util.rememberRuntimeUnits
+import com.nuvio.tv.ui.util.runtimeUnits
 import android.view.KeyEvent as AndroidKeyEvent
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.FastOutSlowInEasing
@@ -896,7 +898,7 @@ private fun NdMetaLines(meta: Meta, isSeries: Boolean, tmdbRating: Float?) {
                 val seasons = meta.videos.mapNotNull { it.season }.filter { it > 0 }.distinct().size
                 if (seasons > 0) add(context.resources.getQuantityString(R.plurals.nd_seasons_title, seasons, seasons))
             } else {
-                meta.runtime?.let { formatRuntime(it) }?.let(::add)
+                meta.runtime?.let { formatRuntime(it, context.resources.runtimeUnits()) }?.let(::add)
             }
         }
     }
@@ -1107,9 +1109,9 @@ private fun NdSynopsisDetails(
             meta.status?.trim()?.takeIf { it.isNotBlank() }?.let {
                 add(stringResource(R.string.nd_fact_status) to it.replaceFirstChar { c -> c.uppercase() })
             }
-            meta.runtime?.let { formatRuntime(it) }?.let { add(stringResource(R.string.nd_fact_episode_length) to it) }
+            meta.runtime?.let { formatRuntime(it, rememberRuntimeUnits()) }?.let { add(stringResource(R.string.nd_fact_episode_length) to it) }
         } else {
-            meta.runtime?.let { formatRuntime(it) }?.let { add(stringResource(R.string.nd_fact_runtime) to it) }
+            meta.runtime?.let { formatRuntime(it, rememberRuntimeUnits()) }?.let { add(stringResource(R.string.nd_fact_runtime) to it) }
             formatYearRange(meta.releaseInfo)?.let { add(stringResource(R.string.nd_fact_released) to it) }
             meta.ageRating?.trim()?.takeIf { it.isNotBlank() }?.let { add(stringResource(R.string.nd_fact_rated) to it) }
         }

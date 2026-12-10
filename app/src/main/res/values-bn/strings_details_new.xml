@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nd_rate_like">আমার ভালো লেগেছে</string>
+    <string name="nd_rate_love">আমার দারুণ লেগেছে!</string>
+    <string name="nd_rate_dislike">আমার জন্য নয়</string>
+    <string name="nd_rate_saved">%1$s ✓</string>
+    <string name="nd_watchlist_add">ওয়াচলিস্টে যোগ করুন</string>
+    <string name="nd_watchlist_on">আপনার ওয়াচলিস্টে আছে</string>
+    <string name="nd_mark_watched">দেখা হয়েছে মার্ক করুন</string>
+    <string name="nd_watched">দেখা হয়েছে</string>
+    <string name="nd_play">প্লে</string>
+    <string name="nd_menu_episodes">পর্বসমূহ</string>
+    <string name="nd_menu_cast">কাস্ট ও ক্রু</string>
+    <string name="nd_menu_trailer">ট্রেইলার চালান</string>
+    <string name="nd_menu_random">যেকোনো পর্ব</string>
+    <plurals name="nd_seasons_count">
+        <item quantity="one">%dটি সিজন</item>
+        <item quantity="other">%dটি সিজন</item>
+    </plurals>
+    <plurals name="nd_seasons_title">
+        <item quantity="one">%dটি সিজন</item>
+        <item quantity="other">%dটি সিজন</item>
+    </plurals>
+    <string name="nd_credit_cast">কাস্ট:</string>
+    <string name="nd_credit_creator">নির্মাতা:</string>
+    <string name="nd_credit_creators">নির্মাতারা:</string>
+    <string name="nd_credit_director">পরিচালক:</string>
+    <string name="nd_fact_genres">জনরা</string>
+    <string name="nd_fact_starring">অভিনয়ে</string>
+    <string name="nd_fact_created_by">নির্মাতা</string>
+    <string name="nd_fact_director">পরিচালক</string>
+    <string name="nd_fact_seasons">সিজন</string>
+    <string name="nd_fact_seasons_value">%1$s · %2$dটি পর্ব</string>
+    <string name="nd_fact_status">স্ট্যাটাস</string>
+    <string name="nd_fact_runtime">দৈর্ঘ্য</string>
+    <string name="nd_fact_episode_length">পর্বের দৈর্ঘ্য</string>
+    <string name="nd_fact_released">মুক্তি</string>
+    <string name="nd_fact_rated">রেটিং</string>
+    <string name="nd_fact_language">মূল ভাষা</string>
+    <string name="nd_fact_country">উৎপত্তির দেশ</string>
+    <string name="nd_row_similar">অনুরূপ টাইটেল</string>
+    <string name="nd_row_reviews">রিভিউ</string>
+    <string name="nd_menu_similar">অনুরূপ টাইটেল</string>
+    <string name="nd_menu_reviews">রিভিউ</string>
+    <string name="nd_panel_similar_like">%1$s-এর মতো</string>
+    <plurals name="nd_panel_reviews_count">
+        <item quantity="one">%dটি রিভিউ</item>
+        <item quantity="other">%dটি রিভিউ</item>
+    </plurals>
+    <string name="nd_panel_reviews_hint">OK চাপলে পুরো রিভিউ খোলে</string>
+    <string name="nd_reviews_loading">রিভিউ লোড হচ্ছে…</string>
+    <string name="nd_reviews_empty">এখনও কোনো রিভিউ নেই।</string>
+    <string name="nd_review_score">%1$d/10</string>
+    <string name="nd_review_source_tmdb">TMDB</string>
+    <string name="nd_panel_seasons_episodes">%1$s · %2$dটি পর্ব</string>
+    <string name="nd_panel_season">সিজন %1$d</string>
+    <string name="nd_panel_specials">স্পেশাল</string>
+    <plurals name="nd_panel_episodes_count">
+        <item quantity="one">%dটি পর্ব</item>
+        <item quantity="other">%dটি পর্ব</item>
+    </plurals>
+    <string name="nd_panel_hold_hint">আরও জানতে পর্বে OK চেপে ধরুন</string>
+    <string name="nd_panel_episode_tag">E%1$02d</string>
+    <string name="nd_panel_minutes">%1$d মিনিট</string>
+    <string name="nd_hold_play">প্লে</string>
+    <string name="nd_hold_liked">ভালো লেগেছে</string>
+    <string name="nd_hold_loved">দারুণ লেগেছে</string>
+    <string name="nd_hold_not_for_me">আমার জন্য নয়</string>
+    <string name="nd_hold_reviews">রিভিউ</string>
+    <string name="nd_episode_reviews_title">রিভিউ · E%1$02d %2$s</string>
+    <string name="nd_episode_reviews_back">ফিরতে Back চাপুন</string>
+    <string name="nd_episode_reviews_empty">এই পর্বের এখনও কোনো রিভিউ নেই। পর্বের রিভিউ Trakt থেকে আসে, তাই Trakt-এ সাইন ইন থাকলে দেখা যায়।</string>
+    <string name="nd_panel_cast_crew">কাস্ট ও ক্রু</string>
+    <string name="nd_panel_cast">কাস্ট</string>
+    <string name="nd_panel_crew">ক্রু</string>
+    <string name="nd_panel_network">নেটওয়ার্ক</string>
+    <string name="nd_panel_production">প্রোডাকশন</string>
+    <string name="nd_panel_cast_counts">%1$d কাস্ট · %2$d ক্রু</string>
+    <string name="nd_panel_no_cast">কোনো কাস্ট তালিকাভুক্ত নেই।</string>
+    <string name="nd_remind_me">মনে করিয়ে দিন</string>
+    <string name="nd_reminder_on">রিমাইন্ডার চালু</string>
+    <string name="nd_coming">আসছে %1$s</string>
+    <string name="nd_episode_code">S%1$d E%2$d</string>
+    <string name="nd_reminder_movie_text">%1$s মুক্তি পেয়েছে। আপনি মনে করিয়ে দিতে বলেছিলেন।</string>
+    <string name="nd_panel_trailers">ট্রেইলার</string>
+    <plurals name="nd_panel_videos_count">
+        <item quantity="one">%dটি ভিডিও</item>
+        <item quantity="other">%dটি ভিডিও</item>
+    </plurals>
+    <string name="nd_trailer_untitled">ট্রেইলার</string>
+</resources>

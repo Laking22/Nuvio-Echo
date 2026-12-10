@@ -1,5 +1,6 @@
 package com.nuvio.tv.ui.screens.home
 
+import com.nuvio.tv.ui.util.runtimeUnits
 import android.content.Context
 import androidx.compose.runtime.Immutable
 import com.nuvio.tv.LocaleCache
@@ -39,6 +40,7 @@ internal fun buildModernHomePresentation(
     val strUpcoming = localizedContext.getString(R.string.cw_upcoming)
     val strTypeMovie = localizedContext.getString(R.string.type_movie)
     val strTypeSeries = localizedContext.getString(R.string.type_series)
+    val runtimeUnits = localizedContext.resources.runtimeUnits()
 
     val rows = buildList {
         val activeCatalogKeys = LinkedHashSet<String>()
@@ -195,6 +197,7 @@ internal fun buildModernHomePresentation(
                                         occurrence = occurrence,
                                         strTypeMovie = strTypeMovie,
                                         strTypeSeries = strTypeSeries,
+                                        runtimeUnits = runtimeUnits,
                                         showFullReleaseDate = input.showFullReleaseDate,
                                         showImdbRatings = input.showImdbRatings,
                                         previousCachedItem = cachedItem?.carouselItem

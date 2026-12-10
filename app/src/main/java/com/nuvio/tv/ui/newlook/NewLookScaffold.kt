@@ -194,6 +194,7 @@ internal fun NewLookScaffold(
     navigateToRoute: (String) -> Unit,
     drawerIcon: @Composable (item: DrawerItem, tint: Color, modifier: Modifier) -> Unit
 ) {
+    val rtl = isRtlLayout()
     val showMenu = currentRoute in rootRoutes
     val onHome = currentRoute == Screen.Home.route
     val focusManager = LocalFocusManager.current
@@ -303,7 +304,7 @@ internal fun NewLookScaffold(
         modifier = Modifier
             .fillMaxSize()
             .onPreviewKeyEvent { event ->
-                if (longPressBackHeld.value && event.key == Key.Back) {
+                if (longPressBackHeld.value && event.key.forLayout(rtl) == Key.Back) {
                     if (event.type == KeyEventType.KeyUp) longPressBackHeld.value = false
                     return@onPreviewKeyEvent true
                 }
@@ -326,11 +327,11 @@ internal fun NewLookScaffold(
                 .fillMaxSize()
                 .then(if (blursMenu && menuHaze != null) Modifier.hazeSource(state = menuHaze) else Modifier)
                 .onPreviewKeyEvent { event ->
-                    if (event.key == Key.DirectionLeft && event.type == KeyEventType.KeyDown) {
+                    if (event.key.forLayout(rtl) == Key.DirectionLeft && event.type == KeyEventType.KeyDown) {
                         leftGate.onLeftDown(event.nativeKeyEvent.eventTime, event.nativeKeyEvent.repeatCount)
                     }
                     // Long-press Back on a root screen goes straight to the menu.
-                    if (event.key == Key.Back && event.type == KeyEventType.KeyDown && showMenu &&
+                    if (event.key.forLayout(rtl) == Key.Back && event.type == KeyEventType.KeyDown && showMenu &&
                         !focusState.any && event.nativeKeyEvent.isLongPress
                     ) {
                         if (!longPressBackHeld.value) {
@@ -344,7 +345,7 @@ internal fun NewLookScaffold(
                 .onKeyEvent { event ->
                     // Left from a screen's left edge moves into the sidebar.
                     if (!menuOnTop && showMenu && !focusState.any && event.type == KeyEventType.KeyDown &&
-                        event.key == Key.DirectionLeft
+                        event.key.forLayout(rtl) == Key.DirectionLeft
                     ) {
                         // Only a held Left, or a fresh one after a pause, opens the sidebar (SidebarLeftGate): the
                         // sidebar's onEnter asks the gate when focus search heads into it, and so does this when there
@@ -539,6 +540,7 @@ internal fun GlassPill(
     mayEnterWithLeft: () -> Boolean = { true },
     drawerIcon: @Composable (item: DrawerItem, tint: Color, modifier: Modifier) -> Unit
 ) {
+    val rtl = isRtlLayout()
     val selectedIndex = items.indexOfFirst { it.route == selectedRoute }.coerceAtLeast(0)
     val at = if (focused && focusedIndex in items.indices) focusedIndex else selectedIndex
     val shape = androidx.compose.foundation.shape.RoundedCornerShape(28.dp)
@@ -562,7 +564,7 @@ internal fun GlassPill(
             .focusGroup()
             .onPreviewKeyEvent { event ->
                 if (event.type != KeyEventType.KeyDown) return@onPreviewKeyEvent false
-                when (event.key) {
+                when (event.key.forLayout(rtl)) {
                     Key.DirectionRight -> {
                         onRight()
                         true
@@ -698,6 +700,7 @@ internal fun GlassTabBar(
     drawerIcon: @Composable (item: DrawerItem, tint: Color, modifier: Modifier) -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val rtl = isRtlLayout()
     var hasFocus by remember { mutableStateOf(false) }
     var focusedIndex by remember { mutableIntStateOf(-1) }
     val bounds = remember { mutableStateMapOf<Int, Pair<Float, Float>>() }
@@ -716,7 +719,7 @@ internal fun GlassTabBar(
             .focusGroup()
             .onPreviewKeyEvent { event ->
                 if (event.type != KeyEventType.KeyDown) return@onPreviewKeyEvent false
-                when (event.key) {
+                when (event.key.forLayout(rtl)) {
                     Key.DirectionDown -> {
                         onDown()
                         true
@@ -814,6 +817,7 @@ internal fun ProfileBubble(
     onBackToMenu: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val rtl = isRtlLayout()
     var focused by remember { mutableStateOf(false) }
     val scale by animateFloatAsState(if (focused) 1.06f else 1f, tween(200), label = "avatarScale")
     val ring = focusRingColor
@@ -832,7 +836,7 @@ internal fun ProfileBubble(
             }
             .onPreviewKeyEvent { event ->
                 if (event.type != KeyEventType.KeyDown) return@onPreviewKeyEvent false
-                when (event.key) {
+                when (event.key.forLayout(rtl)) {
                     Key.DirectionDown, Key.DirectionRight -> {
                         onBackToMenu()
                         true

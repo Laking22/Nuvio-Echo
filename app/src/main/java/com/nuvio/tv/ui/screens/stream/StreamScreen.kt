@@ -712,13 +712,7 @@ private fun LeftContentSection(
                 }
                 if (runtime != null) {
                     Spacer(modifier = Modifier.height(NuvioTheme.spacing.xs))
-                    val runtimeText = if (runtime >= 60) {
-                        val hours = runtime / 60
-                        val mins = runtime % 60
-                        if (mins > 0) "${hours}h ${mins}m" else "${hours}h"
-                    } else {
-                        "${runtime}m"
-                    }
+                    val runtimeText = com.nuvio.tv.ui.util.rememberRuntimeUnits().format(runtime) ?: ""
                     Text(
                         text = runtimeText,
                         style = MaterialTheme.typography.bodyMedium,

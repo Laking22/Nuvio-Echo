@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_calendar">ক্যালেন্ডার</string>
+    <string name="calendar_title">ক্যালেন্ডার</string>
+    <string name="calendar_summary">%1$dটির তারিখ আছে · %2$dটি অনুসরণ করা</string>
+    <string name="calendar_view_list">তালিকা</string>
+    <string name="calendar_view_month">মাস</string>
+    <string name="calendar_loading">আপনার অনুসরণ করা শো দেখা হচ্ছে…</string>
+    <string name="calendar_empty">এখানে এখনও কিছু নেই। লাইব্রেরির শো ও আপনি যেসব শো দেখছেন সেগুলো পরের পর্বসহ দেখা যাবে।</string>
+    <string name="calendar_group_today">আজ</string>
+    <string name="calendar_group_week">এই সপ্তাহে</string>
+    <string name="calendar_group_later">পরে</string>
+    <string name="calendar_group_no_date">তারিখ ঘোষণা হয়নি</string>
+    <string name="calendar_today">আজ</string>
+    <string name="calendar_tomorrow">আগামীকাল</string>
+    <plurals name="calendar_in_days">
+        <item quantity="one">%d দিনে</item>
+        <item quantity="other">%d দিনে</item>
+    </plurals>
+    <plurals name="calendar_in_weeks">
+        <item quantity="one">%d সপ্তাহে</item>
+        <item quantity="other">%d সপ্তাহে</item>
+    </plurals>
+    <plurals name="calendar_in_months">
+        <item quantity="one">%d মাসে</item>
+        <item quantity="other">%d মাসে</item>
+    </plurals>
+    <string name="calendar_episode_code">S%1$d E%2$d</string>
+    <string name="calendar_last_episode">শেষ পর্ব %s</string>
+    <string name="calendar_no_date">এখনও তারিখ নেই</string>
+    <string name="calendar_minutes">%d মিনিট</string>
+    <plurals name="calendar_seasons">
+        <item quantity="one">%dটি সিজন</item>
+        <item quantity="other">%dটি সিজন</item>
+    </plurals>
+    <plurals name="calendar_day_episodes">
+        <item quantity="one">%dটি পর্ব</item>
+        <item quantity="other">%dটি পর্ব</item>
+    </plurals>
+    <string name="calendar_nothing_this_day">এই দিনে কিছু প্রচারিত হবে না</string>
+    <string name="calendar_marker_series_premiere">সিরিজ প্রিমিয়ার</string>
+    <string name="calendar_marker_season_premiere">সিজন প্রিমিয়ার</string>
+    <string name="calendar_marker_finale">সিজন ফিনালে</string>
+    <string name="calendar_marker_mid_season">মিড-সিজন ফিনালে</string>
+    <string name="calendar_open_show">শো খুলুন</string>
+    <string name="calendar_remind_me">মনে করিয়ে দিন</string>
+    <string name="calendar_reminder_on">রিমাইন্ডার চালু</string>
+    <string name="calendar_turn_off_reminder">রিমাইন্ডার বন্ধ করুন</string>
+    <string name="calendar_reminder_hint">মুক্তির দিনে হোমে এটি দেখতে পাবেন।</string>
+    <string name="calendar_due_title">নতুন পর্ব এসেছে</string>
+    <string name="calendar_due_subtitle">আপনি যেসব শোয়ের রিমাইন্ডার চেয়েছিলেন</string>
+    <string name="calendar_due_today">আজ এসেছে</string>
+    <string name="calendar_due_since">%s থেকে এসেছে</string>
+    <string name="calendar_due_dismiss">বাতিল করুন</string>
+    <string name="beta_poster_colour_mesh_title">বিস্তারিতের পেছনে রঙের মেশ</string>
+    <string name="beta_poster_colour_mesh_subtitle">সার্চ ও জনরায় বিস্তারিত প্যানেলে রং দেয়।</string>
+</resources>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_calendar">التقويم</string>
+    <string name="calendar_title">التقويم</string>
+    <string name="calendar_summary">%1$d بتاريخ · %2$d متابَعة</string>
+    <string name="calendar_view_list">قائمة</string>
+    <string name="calendar_view_month">شهر</string>
+    <string name="calendar_loading">جاري فحص المسلسلات التي تتابعها…</string>
+    <string name="calendar_empty">لا يوجد شيء هنا بعد. المسلسلات في مكتبتك وما تشاهده تظهر مع حلقتها التالية.</string>
+    <string name="calendar_group_today">اليوم</string>
+    <string name="calendar_group_week">هذا الأسبوع</string>
+    <string name="calendar_group_later">لاحقًا</string>
+    <string name="calendar_group_no_date">لم يُعلن عن موعد</string>
+    <string name="calendar_today">اليوم</string>
+    <string name="calendar_tomorrow">غدًا</string>
+    <plurals name="calendar_in_days">
+        <item quantity="zero">بعد %d يوم</item>
+        <item quantity="one">بعد يوم</item>
+        <item quantity="two">بعد يومين</item>
+        <item quantity="few">بعد %d أيام</item>
+        <item quantity="many">بعد %d يومًا</item>
+        <item quantity="other">بعد %d يوم</item>
+    </plurals>
+    <plurals name="calendar_in_weeks">
+        <item quantity="zero">بعد %d أسبوع</item>
+        <item quantity="one">بعد أسبوع</item>
+        <item quantity="two">بعد أسبوعين</item>
+        <item quantity="few">بعد %d أسابيع</item>
+        <item quantity="many">بعد %d أسبوعًا</item>
+        <item quantity="other">بعد %d أسبوع</item>
+    </plurals>
+    <plurals name="calendar_in_months">
+        <item quantity="zero">بعد %d شهر</item>
+        <item quantity="one">بعد شهر</item>
+        <item quantity="two">بعد شهرين</item>
+        <item quantity="few">بعد %d أشهر</item>
+        <item quantity="many">بعد %d شهرًا</item>
+        <item quantity="other">بعد %d شهر</item>
+    </plurals>
+    <string name="calendar_episode_code">S%1$d E%2$d</string>
+    <string name="calendar_last_episode">آخر حلقة %s</string>
+    <string name="calendar_no_date">لا موعد بعد</string>
+    <string name="calendar_minutes">%d د</string>
+    <plurals name="calendar_seasons">
+        <item quantity="zero">%d موسم</item>
+        <item quantity="one">موسم واحد</item>
+        <item quantity="two">موسمان</item>
+        <item quantity="few">%d مواسم</item>
+        <item quantity="many">%d موسمًا</item>
+        <item quantity="other">%d موسم</item>
+    </plurals>
+    <plurals name="calendar_day_episodes">
+        <item quantity="zero">%d حلقة</item>
+        <item quantity="one">حلقة واحدة</item>
+        <item quantity="two">حلقتان</item>
+        <item quantity="few">%d حلقات</item>
+        <item quantity="many">%d حلقة</item>
+        <item quantity="other">%d حلقة</item>
+    </plurals>
+    <string name="calendar_nothing_this_day">لا شيء يُعرض في هذا اليوم</string>
+    <string name="calendar_marker_series_premiere">العرض الأول للمسلسل</string>
+    <string name="calendar_marker_season_premiere">العرض الأول للموسم</string>
+    <string name="calendar_marker_finale">خاتمة الموسم</string>
+    <string name="calendar_marker_mid_season">خاتمة منتصف الموسم</string>
+    <string name="calendar_open_show">فتح المسلسل</string>
+    <string name="calendar_remind_me">ذكّرني</string>
+    <string name="calendar_reminder_on">التذكير مفعّل</string>
+    <string name="calendar_turn_off_reminder">إيقاف التذكير</string>
+    <string name="calendar_reminder_hint">ستراه في الرئيسية يوم صدوره.</string>
+    <string name="calendar_due_title">صدرت حلقات جديدة</string>
+    <string name="calendar_due_subtitle">من المسلسلات التي طلبت التذكير بها</string>
+    <string name="calendar_due_today">صدر اليوم</string>
+    <string name="calendar_due_since">صدر منذ %s</string>
+    <string name="calendar_due_dismiss">تجاهل</string>
+    <string name="beta_poster_colour_mesh_title">شبكة ألوان خلف التفاصيل</string>
+    <string name="beta_poster_colour_mesh_subtitle">تلوّن لوحة التفاصيل في البحث والتصنيفات.</string>
+</resources>

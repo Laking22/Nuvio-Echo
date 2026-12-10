@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_calendar">Calendario</string>
+    <string name="calendar_title">Calendario</string>
+    <string name="calendar_summary">%1$d con fecha · %2$d seguidas</string>
+    <string name="calendar_view_list">Lista</string>
+    <string name="calendar_view_month">Mes</string>
+    <string name="calendar_loading">Revisando las series que sigues…</string>
+    <string name="calendar_empty">Aún no hay nada aquí. Las series de tu biblioteca y las que estás viendo aparecen con su próximo episodio.</string>
+    <string name="calendar_group_today">Hoy</string>
+    <string name="calendar_group_week">Esta semana</string>
+    <string name="calendar_group_later">Más adelante</string>
+    <string name="calendar_group_no_date">Sin fecha anunciada</string>
+    <string name="calendar_today">Hoy</string>
+    <string name="calendar_tomorrow">Mañana</string>
+    <plurals name="calendar_in_days">
+        <item quantity="one">en %d día</item>
+        <item quantity="other">en %d días</item>
+    </plurals>
+    <plurals name="calendar_in_weeks">
+        <item quantity="one">en %d semana</item>
+        <item quantity="other">en %d semanas</item>
+    </plurals>
+    <plurals name="calendar_in_months">
+        <item quantity="one">en %d mes</item>
+        <item quantity="other">en %d meses</item>
+    </plurals>
+    <string name="calendar_episode_code">T%1$d E%2$d</string>
+    <string name="calendar_last_episode">Último episodio %s</string>
+    <string name="calendar_no_date">Aún sin fecha</string>
+    <string name="calendar_minutes">%d min</string>
+    <plurals name="calendar_seasons">
+        <item quantity="one">%d temporada</item>
+        <item quantity="other">%d temporadas</item>
+    </plurals>
+    <plurals name="calendar_day_episodes">
+        <item quantity="one">%d episodio</item>
+        <item quantity="other">%d episodios</item>
+    </plurals>
+    <string name="calendar_nothing_this_day">No se emite nada este día</string>
+    <string name="calendar_marker_series_premiere">Estreno de la serie</string>
+    <string name="calendar_marker_season_premiere">Estreno de temporada</string>
+    <string name="calendar_marker_finale">Final de temporada</string>
+    <string name="calendar_marker_mid_season">Final de media temporada</string>
+    <string name="calendar_open_show">Abrir la serie</string>
+    <string name="calendar_remind_me">Recordarme</string>
+    <string name="calendar_reminder_on">Recordatorio activado</string>
+    <string name="calendar_turn_off_reminder">Desactivar recordatorio</string>
+    <string name="calendar_reminder_hint">Lo verás en Inicio el día que salga.</string>
+    <string name="calendar_due_title">Ya hay episodios nuevos</string>
+    <string name="calendar_due_subtitle">De las series de las que pediste recordatorio</string>
+    <string name="calendar_due_today">Sale hoy</string>
+    <string name="calendar_due_since">Disponible desde %s</string>
+    <string name="calendar_due_dismiss">Descartar</string>
+    <string name="beta_poster_colour_mesh_title">Malla de color tras los detalles</string>
+    <string name="beta_poster_colour_mesh_subtitle">Colorea el panel de detalles en Búsqueda y Géneros.</string>
+</resources>

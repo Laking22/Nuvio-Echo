@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nd_rate_like">Jeg kan lide den</string>
+    <string name="nd_rate_love">Jeg elsker den!</string>
+    <string name="nd_rate_dislike">Ikke noget for mig</string>
+    <string name="nd_rate_saved">%1$s ✓</string>
+    <string name="nd_watchlist_add">Føj til overvågningsliste</string>
+    <string name="nd_watchlist_on">På din overvågningsliste</string>
+    <string name="nd_mark_watched">Markér som set</string>
+    <string name="nd_watched">Set</string>
+    <string name="nd_play">Afspil</string>
+    <string name="nd_menu_episodes">Afsnit</string>
+    <string name="nd_menu_cast">Medvirkende &amp; stab</string>
+    <string name="nd_menu_trailer">Afspil trailer</string>
+    <string name="nd_menu_random">Tilfældigt afsnit</string>
+    <plurals name="nd_seasons_count">
+        <item quantity="one">%d sæson</item>
+        <item quantity="other">%d sæsoner</item>
+    </plurals>
+    <plurals name="nd_seasons_title">
+        <item quantity="one">%d sæson</item>
+        <item quantity="other">%d sæsoner</item>
+    </plurals>
+    <string name="nd_credit_cast">Medvirkende:</string>
+    <string name="nd_credit_creator">Skaber:</string>
+    <string name="nd_credit_creators">Skabere:</string>
+    <string name="nd_credit_director">Instruktør:</string>
+    <string name="nd_fact_genres">Genrer</string>
+    <string name="nd_fact_starring">Med</string>
+    <string name="nd_fact_created_by">Skabt af</string>
+    <string name="nd_fact_director">Instruktør</string>
+    <string name="nd_fact_seasons">Sæsoner</string>
+    <string name="nd_fact_seasons_value">%1$s · %2$d afsnit</string>
+    <string name="nd_fact_status">Status</string>
+    <string name="nd_fact_runtime">Spilletid</string>
+    <string name="nd_fact_episode_length">Afsnitslængde</string>
+    <string name="nd_fact_released">Udgivet</string>
+    <string name="nd_fact_rated">Aldersgrænse</string>
+    <string name="nd_fact_language">Originalsprog</string>
+    <string name="nd_fact_country">Oprindelsesland</string>
+    <string name="nd_row_similar">Lignende titler</string>
+    <string name="nd_row_reviews">Anmeldelser</string>
+    <string name="nd_menu_similar">Lignende titler</string>
+    <string name="nd_menu_reviews">Anmeldelser</string>
+    <string name="nd_panel_similar_like">Som %1$s</string>
+    <plurals name="nd_panel_reviews_count">
+        <item quantity="one">%d anmeldelse</item>
+        <item quantity="other">%d anmeldelser</item>
+    </plurals>
+    <string name="nd_panel_reviews_hint">OK åbner hele anmeldelsen</string>
+    <string name="nd_reviews_loading">Indlæser anmeldelser…</string>
+    <string name="nd_reviews_empty">Ingen anmeldelser endnu.</string>
+</resources>

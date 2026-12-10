@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_calendar">Kalendář</string>
+    <string name="calendar_title">Kalendář</string>
+    <string name="calendar_summary">S datem: %1$d · sledovaných: %2$d</string>
+    <string name="calendar_view_list">Seznam</string>
+    <string name="calendar_view_month">Měsíc</string>
+    <string name="calendar_loading">Kontrola seriálů, které sledujete…</string>
+    <string name="calendar_empty">Zatím tu nic není. Seriály ve vaší knihovně a seriály, které sledujete, se zobrazí s další epizodou.</string>
+    <string name="calendar_group_today">Dnes</string>
+    <string name="calendar_group_week">Tento týden</string>
+    <string name="calendar_group_later">Později</string>
+    <string name="calendar_group_no_date">Datum nebylo oznámeno</string>
+    <string name="calendar_today">Dnes</string>
+    <string name="calendar_tomorrow">Zítra</string>
+    <plurals name="calendar_in_days">
+        <item quantity="one">za %d den</item>
+        <item quantity="few">za %d dny</item>
+        <item quantity="many">za %d dne</item>
+        <item quantity="other">za %d dní</item>
+    </plurals>
+    <plurals name="calendar_in_weeks">
+        <item quantity="one">za %d týden</item>
+        <item quantity="few">za %d týdny</item>
+        <item quantity="many">za %d týdne</item>
+        <item quantity="other">za %d týdnů</item>
+    </plurals>
+    <plurals name="calendar_in_months">
+        <item quantity="one">za %d měsíc</item>
+        <item quantity="few">za %d měsíce</item>
+        <item quantity="many">za %d měsíce</item>
+        <item quantity="other">za %d měsíců</item>
+    </plurals>
+    <string name="calendar_episode_code">S%1$d E%2$d</string>
+    <string name="calendar_last_episode">Poslední epizoda %s</string>
+    <string name="calendar_no_date">Zatím bez data</string>
+    <string name="calendar_minutes">%d min</string>
+    <plurals name="calendar_seasons">
+        <item quantity="one">%d sezóna</item>
+        <item quantity="few">%d sezóny</item>
+        <item quantity="many">%d sezóny</item>
+        <item quantity="other">%d sezón</item>
+    </plurals>
+    <plurals name="calendar_day_episodes">
+        <item quantity="one">%d epizoda</item>
+        <item quantity="few">%d epizody</item>
+        <item quantity="many">%d epizody</item>
+        <item quantity="other">%d epizod</item>
+    </plurals>
+    <string name="calendar_nothing_this_day">Tento den se nic nevysílá</string>
+    <string name="calendar_marker_series_premiere">Premiéra seriálu</string>
+    <string name="calendar_marker_season_premiere">Premiéra sezóny</string>
+    <string name="calendar_marker_finale">Finále sezóny</string>
+    <string name="calendar_marker_mid_season">Finále poloviny sezóny</string>
+    <string name="calendar_open_show">Otevřít seriál</string>
+    <string name="calendar_remind_me">Připomenout</string>
+    <string name="calendar_reminder_on">Připomenutí zapnuto</string>
+    <string name="calendar_turn_off_reminder">Vypnout připomenutí</string>
+    <string name="calendar_reminder_hint">Uvidíte to na Domově v den vydání.</string>
+    <string name="calendar_due_title">Nové epizody jsou venku</string>
+    <string name="calendar_due_subtitle">Ze seriálů, u kterých jste chtěli připomenutí</string>
+    <string name="calendar_due_today">Venku dnes</string>
+    <string name="calendar_due_since">Venku od %s</string>
+    <string name="calendar_due_dismiss">Zavřít</string>
+    <string name="beta_poster_colour_mesh_title">Barevná mřížka za detaily</string>
+    <string name="beta_poster_colour_mesh_subtitle">Obarví panel detailů ve Vyhledávání a Žánrech.</string>
+</resources>

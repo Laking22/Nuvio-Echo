@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nd_rate_like">Sviđa mi se</string>
+    <string name="nd_rate_love">Obožavam ovo!</string>
+    <string name="nd_rate_dislike">Nije za mene</string>
+    <string name="nd_rate_saved">%1$s ✓</string>
+    <string name="nd_watchlist_add">Dodaj na listu za gledanje</string>
+    <string name="nd_watchlist_on">Na vašoj listi za gledanje</string>
+    <string name="nd_mark_watched">Označi kao odgledano</string>
+    <string name="nd_watched">Odgledano</string>
+    <string name="nd_play">Pusti</string>
+    <string name="nd_menu_episodes">Epizode</string>
+    <string name="nd_menu_cast">Glumci i ekipa</string>
+    <string name="nd_menu_trailer">Pusti trejler</string>
+    <string name="nd_menu_random">Nasumična epizoda</string>
+    <plurals name="nd_seasons_count">
+        <item quantity="one">%d sezona</item>
+        <item quantity="few">%d sezone</item>
+        <item quantity="other">%d sezona</item>
+    </plurals>
+    <plurals name="nd_seasons_title">
+        <item quantity="one">%d sezona</item>
+        <item quantity="few">%d sezone</item>
+        <item quantity="other">%d sezona</item>
+    </plurals>
+    <string name="nd_credit_cast">Uloge:</string>
+    <string name="nd_credit_creator">Autor:</string>
+    <string name="nd_credit_creators">Autori:</string>
+    <string name="nd_credit_director">Reditelj:</string>
+    <string name="nd_fact_genres">Žanrovi</string>
+    <string name="nd_fact_starring">Glume</string>
+    <string name="nd_fact_created_by">Autor</string>
+    <string name="nd_fact_director">Reditelj</string>
+    <string name="nd_fact_seasons">Sezone</string>
+    <string name="nd_fact_seasons_value">%1$s · epizoda: %2$d</string>
+    <string name="nd_fact_status">Status</string>
+    <string name="nd_fact_runtime">Trajanje</string>
+    <string name="nd_fact_episode_length">Trajanje epizode</string>
+    <string name="nd_fact_released">Objavljeno</string>
+    <string name="nd_fact_rated">Ocena sadržaja</string>
+    <string name="nd_fact_language">Originalni jezik</string>
+    <string name="nd_fact_country">Zemlja porekla</string>
+    <string name="nd_row_similar">Slični naslovi</string>
+    <string name="nd_row_reviews">Recenzije</string>
+    <string name="nd_menu_similar">Slični naslovi</string>
+    <string name="nd_menu_reviews">Recenzije</string>
+    <string name="nd_panel_similar_like">Slično kao %1$s</string>
+    <plurals name="nd_panel_reviews_count">
+        <item quantity="one">%d recenzija</item>
+        <item quantity="few">%d recenzije</item>
+        <item quantity="other">%d recenzija</item>
+    </plurals>
+    <string name="nd_panel_reviews_hint">OK otvara celu recenziju</string>
+    <string name="nd_reviews_loading">Učitavanje recenzija…</string>
+    <string name="nd_reviews_empty">Još nema recenzija.</string>
+    <string name="nd_review_score">%1$d/10</string>
+    <string name="nd_review_source_tmdb">TMDB</string>
+    <string name="nd_panel_seasons_episodes">%1$s · epizoda: %2$d</string>
+    <string name="nd_panel_season">Sezona %1$d</string>
+    <string name="nd_panel_specials">Specijalne epizode</string>
+    <plurals name="nd_panel_episodes_count">
+        <item quantity="one">%d epizoda</item>
+        <item quantity="few">%d epizode</item>
+        <item quantity="other">%d epizoda</item>
+    </plurals>
+    <string name="nd_panel_hold_hint">Držite OK na epizodi za više opcija</string>
+    <string name="nd_panel_episode_tag">E%1$02d</string>
+    <string name="nd_panel_minutes">%1$d min</string>
+    <string name="nd_hold_play">Pusti</string>
+    <string name="nd_hold_liked">Sviđa mi se</string>
+    <string name="nd_hold_loved">Obožavam</string>
+    <string name="nd_hold_not_for_me">Nije za mene</string>
+    <string name="nd_hold_reviews">Recenzije</string>
+    <string name="nd_episode_reviews_title">Recenzije · E%1$02d %2$s</string>
+    <string name="nd_episode_reviews_back">Nazad za povratak</string>
+    <string name="nd_episode_reviews_empty">Još nema recenzija za ovu epizodu. Recenzije epizoda dolaze sa Trakt-a, pa se prikazuju kada ste prijavljeni na Trakt.</string>
+    <string name="nd_panel_cast_crew">Glumci i ekipa</string>
+    <string name="nd_panel_cast">Glumci</string>
+    <string name="nd_panel_crew">Ekipa</string>
+    <string name="nd_panel_network">Mreža</string>
+    <string name="nd_panel_production">Produkcija</string>
+    <string name="nd_panel_cast_counts">Glumaca: %1$d · ekipa: %2$d</string>
+    <string name="nd_panel_no_cast">Nema navedenih glumaca.</string>
+    <string name="nd_remind_me">Podseti me</string>
+    <string name="nd_reminder_on">Podsetnik uključen</string>
+    <string name="nd_coming">Stiže: %1$s</string>
+    <string name="nd_episode_code">S%1$d E%2$d</string>
+    <string name="nd_reminder_movie_text">Izašlo je: %1$s. Tražili ste podsetnik.</string>
+    <string name="nd_panel_trailers">Trejleri</string>
+    <plurals name="nd_panel_videos_count">
+        <item quantity="one">%d video</item>
+        <item quantity="few">%d videa</item>
+        <item quantity="other">%d videa</item>
+    </plurals>
+    <string name="nd_trailer_untitled">Trejler</string>
+</resources>

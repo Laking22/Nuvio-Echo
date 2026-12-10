@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nd_rate_like">Μου αρέσει</string>
+    <string name="nd_rate_love">Το λατρεύω!</string>
+    <string name="nd_rate_dislike">Δεν είναι για μένα</string>
+    <string name="nd_rate_saved">%1$s ✓</string>
+    <string name="nd_watchlist_add">Προσθήκη στη λίστα παρακολούθησης</string>
+    <string name="nd_watchlist_on">Στη λίστα παρακολούθησης</string>
+    <string name="nd_mark_watched">Σήμανση ως προβληθέν</string>
+    <string name="nd_watched">Προβλήθηκε</string>
+    <string name="nd_play">Αναπαραγωγή</string>
+    <string name="nd_menu_episodes">Επεισόδια</string>
+    <string name="nd_menu_cast">Ηθοποιοί &amp; Συντελεστές</string>
+    <string name="nd_menu_trailer">Αναπαραγωγή τρέιλερ</string>
+    <string name="nd_menu_random">Τυχαίο επεισόδιο</string>
+    <plurals name="nd_seasons_count">
+        <item quantity="one">%d κύκλος</item>
+        <item quantity="other">%d κύκλοι</item>
+    </plurals>
+    <plurals name="nd_seasons_title">
+        <item quantity="one">%d Κύκλος</item>
+        <item quantity="other">%d Κύκλοι</item>
+    </plurals>
+    <string name="nd_credit_cast">Ηθοποιοί:</string>
+    <string name="nd_credit_creator">Δημιουργός:</string>
+    <string name="nd_credit_creators">Δημιουργοί:</string>
+    <string name="nd_credit_director">Σκηνοθέτης:</string>
+    <string name="nd_fact_genres">Είδη</string>
+    <string name="nd_fact_starring">Πρωταγωνιστούν</string>
+    <string name="nd_fact_created_by">Δημιουργός</string>
+    <string name="nd_fact_director">Σκηνοθεσία</string>
+    <string name="nd_fact_seasons">Κύκλοι</string>
+    <string name="nd_fact_seasons_value">%1$s · %2$d επεισόδια</string>
+    <string name="nd_fact_status">Κατάσταση</string>
+    <string name="nd_fact_runtime">Διάρκεια</string>
+    <string name="nd_fact_episode_length">Διάρκεια επεισοδίου</string>
+    <string name="nd_fact_released">Κυκλοφόρησε</string>
+    <string name="nd_fact_rated">Αξιολόγηση</string>
+    <string name="nd_fact_language">Αρχική γλώσσα</string>
+    <string name="nd_fact_country">Χώρα παραγωγής</string>
+    <string name="nd_row_similar">Παρόμοιοι τίτλοι</string>
+    <string name="nd_row_reviews">Κριτικές</string>
+    <string name="nd_menu_similar">Παρόμοιοι τίτλοι</string>
+    <string name="nd_menu_reviews">Κριτικές</string>
+    <string name="nd_panel_similar_like">Όπως το %1$s</string>
+    <plurals name="nd_panel_reviews_count">
+        <item quantity="one">%d κριτική</item>
+        <item quantity="other">%d κριτικές</item>
+    </plurals>
+    <string name="nd_panel_reviews_hint">Το OK ανοίγει ολόκληρη την κριτική</string>
+    <string name="nd_reviews_loading">Φόρτωση κριτικών…</string>
+    <string name="nd_reviews_empty">Δεν υπάρχουν ακόμα κριτικές.</string>
+    <string name="nd_review_score">%1$d/10</string>
+    <string name="nd_review_source_tmdb">TMDB</string>
+    <string name="nd_panel_seasons_episodes">%1$s · %2$d επεισόδια</string>
+    <string name="nd_panel_season">Κύκλος %1$d</string>
+    <string name="nd_panel_specials">Ειδικά</string>
+    <plurals name="nd_panel_episodes_count">
+        <item quantity="one">%d επεισόδιο</item>
+        <item quantity="other">%d επεισόδια</item>
+    </plurals>
+    <string name="nd_panel_hold_hint">Κρατήστε πατημένο το OK σε ένα επεισόδιο για περισσότερα</string>
+    <string name="nd_panel_episode_tag">E%1$02d</string>
+    <string name="nd_panel_minutes">%1$d λεπ.</string>
+    <string name="nd_hold_play">Αναπαραγωγή</string>
+    <string name="nd_hold_liked">Σας άρεσε</string>
+    <string name="nd_hold_loved">Το λατρέψατε</string>
+    <string name="nd_hold_not_for_me">Δεν είναι για μένα</string>
+    <string name="nd_hold_reviews">Κριτικές</string>
+    <string name="nd_episode_reviews_title">Κριτικές · E%1$02d %2$s</string>
+    <string name="nd_episode_reviews_back">Πίσω για επιστροφή</string>
+    <string name="nd_episode_reviews_empty">Δεν υπάρχουν ακόμα κριτικές για αυτό το επεισόδιο. Οι κριτικές επεισοδίων προέρχονται από το Trakt, οπότε εμφανίζονται όταν έχετε συνδεθεί στο Trakt.</string>
+    <string name="nd_panel_cast_crew">Ηθοποιοί &amp; Συντελεστές</string>
+    <string name="nd_panel_cast">Ηθοποιοί</string>
+    <string name="nd_panel_crew">Συντελεστές</string>
+    <string name="nd_panel_network">Δίκτυο</string>
+    <string name="nd_panel_production">Παραγωγή</string>
+    <string name="nd_panel_cast_counts">%1$d ηθοποιοί · %2$d συντελεστές</string>
+    <string name="nd_panel_no_cast">Δεν αναφέρονται ηθοποιοί.</string>
+    <string name="nd_remind_me">Υπενθύμιση</string>
+    <string name="nd_reminder_on">Υπενθύμιση ενεργή</string>
+    <string name="nd_coming">Έρχεται %1$s</string>
+    <string name="nd_episode_code">S%1$d E%2$d</string>
+    <string name="nd_reminder_movie_text">Το %1$s κυκλοφόρησε. Ζητήσατε υπενθύμιση.</string>
+    <string name="nd_panel_trailers">Τρέιλερ</string>
+    <plurals name="nd_panel_videos_count">
+        <item quantity="one">%d βίντεο</item>
+        <item quantity="other">%d βίντεο</item>
+    </plurals>
+    <string name="nd_trailer_untitled">Τρέιλερ</string>
+</resources>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bins_tab">Кутии</string>
+    <string name="bins_default_name">Запазени</string>
+    <string name="bins_sort">Сортиране</string>
+    <string name="bins_sort_recent">Наскоро разгледани</string>
+    <string name="bins_sort_custom">Собствен ред</string>
+    <string name="bins_custom_order">Собствен ред</string>
+    <string name="bins_custom_order_done">Готово</string>
+    <string name="bins_create">Създай кутия</string>
+    <string name="bins_refresh">Обнови</string>
+    <string name="bins_name_title">Именувай кутията</string>
+    <string name="bins_rename_title">Преименувай кутията</string>
+    <string name="bins_name_hint">напр. Ужаси на ед
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ дъх</string>
+    <string name="bins_create_button">Създай</string>
+    <string name="bins_name_blank">Първо въведи име за кутията.</string>
+    <string name="bins_name_taken">Вече имаш кутия на име „%1$s“.</string>
+    <string name="bins_created">Създадена „%1$s“</string>
+    <string name="bins_deleted">Изтрита „%1$s“</string>
+    <string name="bins_starred">„%1$s“ вече е кутията ти по подразбиране</string>
+    <string name="bins_unstarred">Няма кутия по подразбиране. Бутонът Кутия ще пита къде да отиват заглавията</string>
+    <string name="bins_custom_order_saved">Собственият ред е запазен</string>
+    <string name="bins_reorder_hint_bins">Избери кутия, после друга, за да ги размениш</string>
+    <string name="bins_reorder_hint_titles">Избери заглавие, после друго, за да ги размениш</string>
+    <string name="bins_reorder_pick_bin">Избери кутия за преместване · Назад, когато свършиш</string>
+    <string name="bins_reorder_pick_title">Избери заглавие за преместване · Назад, когато свършиш</string>
+    <string name="bins_reorder_place">Сега избери къде да отиде · Назад за отказ</string>
+    <plurals name="bins_title_count">
+        <item quantity="one">%d заглавие</item>
+        <item quantity="other">%d заглавия</item>
+    </plurals>
+    <string name="bins_empty_label">Празна</string>
+    <string name="bins_viewed">Разгледана %1$s</string>
+    <string name="bins_not_viewed">Още не е отваряна</string>
+    <string name="bins_default_label">Кутия по подразбиране</string>
+    <string name="bins_star_cd">Звезда на кутията по подразбиране</string>
+    <string name="bins_empty_title">Все още няма кутии</string>
+    <string name="bins_empty_subtitle">Натисни +, за да направиш първата си кутия, после добавяй заглавия с бутона Кутия на страницата на всяко заглавие.</string>
+    <string name="bin_empty_title">Тази кутия е празна</string>
+    <string name="bin_empty_subtitle">Отвори което и да е заглавие и използвай бутона му Кутия, за да го добавиш тук.</string>
+    <string name="bin_back_hint">Назад за всички кутии</string>
+    <string name="bins_menu_star">Направи кутия по подразбиране</string>
+    <string name="bins_menu_unstar">Махни звездата</string>
+    <string name="bins_menu_rename">Преименувай</string>
+    <string name="bins_menu_delete">Изтрий кутията</string>
+    <string name="bins_delete_title">Да се изтрие ли „%1$s“?</string>
+    <string name="bins_delete_subtitle">Заглавията, които са само в тази кутия, напускат и библиотеката ти.</string>
+    <string name="bins_title_open">Отвори</string>
+    <string name="bins_title_remove">Премахни от %1$s</string>
+    <string name="bins_removed_from">Премахнато от %1$s</string>
+    <string name="nd_bin_add">Добави в кутия</string>
+    <string name="nd_bin_in">В %1$s</string>
+    <string name="nd_bin_in_many">В %1$d кутии</string>
+    <string name="nd_bin_picker_title">Добави в кутия</string>
+    <string name="nd_bin_new">Нова кутия</string>
+    <string name="detail_added_to_bin">Добавено в %1$s</string>
+    <string name="detail_removed_from_bin">Премахнато от %1$s</string>
+    <string name="home_poster_add_to_bin">Добави в „%1$s“</string>
+    <string name="home_poster_remove_from_bin">Премахни от „%1$s“</string>
+    <string name="home_poster_choose_bin">Кутии…</string>
+    <string name="home_poster_in_bins">В %1$d кутии…</string>
+</resources>

@@ -18,7 +18,6 @@
     <locale android:name="pt-BR"/>
     <locale android:name="tr"/>
     <locale android:name="uk"/>
-    <locale android:name="se"/>
     <locale android:name="cs"/>
     <locale android:name="sk"/>
     <locale android:name="sl"/>
@@ -38,4 +37,5 @@
     <locale android:name="zh-TW"/>
     <locale android:name="bn"/>
     <locale android:name="hr"/>
+    <locale android:name="no"/>
 </locale-config>

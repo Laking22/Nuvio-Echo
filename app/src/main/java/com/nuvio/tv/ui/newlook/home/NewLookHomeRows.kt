@@ -111,7 +111,9 @@ internal data class BuiltInTitles(
     val topMovies: String,
     val topShows: String,
     val movie: String,
-    val show: String
+    val show: String,
+    /** The Smart Highlights' names in the app's language, by theme id ([rememberSmartThemeNames]). */
+    val smartThemes: Map<String, String> = emptyMap()
 )
 
 /**
@@ -320,12 +322,14 @@ private fun smartCandidates(
         val nameBlocked = row.aiNamed && (prefix + HighlightNameFilter.normalise(row.title)) in settings.blockedHighlights
         val aiNamed = row.aiNamed && settings.smartHighlightAiNames && !nameBlocked
         val key = SMART_ROW_PREFIX + row.themeId
+        // A built-in theme's name in the app's language; a user's list keeps its own name.
+        val ownName = titles.smartThemes[row.themeId] ?: row.catalogueTitle
         NewLookRow(
             key = key,
-            title = if (aiNamed) row.title else row.catalogueTitle,
+            title = if (aiNamed) row.title else ownName,
             kind = RowKind.HIGHLIGHT,
             items = items.mapIndexed { i, item -> builtInItem(key, item, i, titles) },
-            smart = SmartRowInfo(row.themeId, row.catalogueTitle, aiNamed)
+            smart = SmartRowInfo(row.themeId, ownName, aiNamed)
         )
     }
 }

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nd_rate_like">Харесвам го</string>
+    <string name="nd_rate_love">Обожавам го!</string>
+    <string name="nd_rate_dislike">Не е за мен</string>
+    <string name="nd_rate_saved">%1$s ✓</string>
+    <string name="nd_watchlist_add">Добави в списъка за гледане</string>
+    <string name="nd_watchlist_on">В списъка ти за гледане</string>
+    <string name="nd_mark_watched">Отбележи като гледано</string>
+    <string name="nd_watched">Гледано</string>
+    <string name="nd_play">Пусни</string>
+    <string name="nd_menu_episodes">Епизоди</string>
+    <string name="nd_menu_cast">Екип</string>
+    <string name="nd_menu_trailer">Пусни трейлъра</string>
+    <string name="nd_menu_random">Случаен епизод</string>
+    <plurals name="nd_seasons_count">
+        <item quantity="one">%d сезон</item>
+        <item quantity="other">%d сезона</item>
+    </plurals>
+    <plurals name="nd_seasons_title">
+        <item quantity="one">%d сезон</item>
+        <item quantity="other">%d сезона</item>
+    </plurals>
+    <string name="nd_credit_cast">Актьори:</string>
+    <string name="nd_credit_creator">Създател:</string>
+    <string name="nd_credit_creators">Създатели:</string>
+    <string name="nd_credit_director">Режисьор:</string>
+    <string name="nd_fact_genres">Жанрове</string>
+    <string name="nd_fact_starring">В ролите</string>
+    <string name="nd_fact_created_by">Създаден от</string>
+    <string name="nd_fact_director">Режисьор</string>
+    <string name="nd_fact_seasons">Сезони</string>
+    <string name="nd_fact_seasons_value">%1$s · %2$d епизода</string>
+    <string name="nd_fact_status">Състояние</string>
+    <string name="nd_fact_runtime">Продължителност</string>
+    <string name="nd_fact_episode_length">Продължителност на епизод</string>
+    <string name="nd_fact_released">Излязъл</string>
+</resources>

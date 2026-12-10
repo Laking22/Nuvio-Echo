@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_calendar">Календар</string>
+    <string name="calendar_title">Календар</string>
+    <string name="calendar_summary">%1$d с дата · %2$d следвани</string>
+    <string name="calendar_view_list">Списък</string>
+    <string name="calendar_view_month">Месец</string>
+    <string name="calendar_loading">Проверка на сериалите, които следваш…</string>
+    <string name="calendar_empty">Все още нищо тук. Сериалите от библиотеката ти и тези, които гледаш, се появяват със следващия си епизод.</string>
+    <string name="calendar_group_today">Днес</string>
+    <string name="calendar_group_week">Тази седмица</string>
+    <string name="calendar_group_later">По-късно</string>
+    <string name="calendar_group_no_date">Без обявена дата</string>
+    <string name="calendar_today">Днес</string>
+    <string name="calendar_tomorrow">Утре</string>
+    <plurals name="calendar_in_days">
+        <item quantity="one">след %d ден</item>
+        <item quantity="other">след %d дни</item>
+    </plurals>
+    <plurals name="calendar_in_weeks">
+        <item quantity="one">след %d седмица</item>
+        <item quantity="other">след %d седмици</item>
+    </plurals>
+    <plurals name="calendar_in_months">
+        <item quantity="one">след %d месец</item>
+        <item quantity="other">след %d месеца</item>
+    </plurals>
+    <string name="calendar_episode_code">S%1$d E%2$d</string>
+    <string name="calendar_last_episode">Последен епизод %s</string>
+    <string name="calendar_no_date">Още без дата</string>
+    <string name="calendar_minutes">%d мин</string>
+    <plurals name="calendar_seasons">
+        <item quantity="one">%d сезон</item>
+        <item quantity="other">%d сезона</item>
+    </plurals>
+    <plurals name="calendar_day_episodes">
+        <item quantity="one">%d епизод</item>
+        <item quantity="other">%d епизода</item>
+    </plurals>
+    <string name="calendar_nothing_this_day">Нищо не излиза този ден</string>
+    <string name="calendar_marker_series_premiere">Премиера на сериала</string>
+    <string name="calendar_marker_season_premiere">Премиера на сезона</string>
+    <string name="calendar_marker_finale">Финал на сезона</string>
+    <string name="calendar_marker_mid_season">Финал на средата на сезона</string>
+    <string name="calendar_open_show">Отвори сериала</string>
+    <string name="calendar_remind_me">Напомни ми</string>
+    <string name="calendar_reminder_on">Напомнянето е включено</string>
+    <string name="calendar_turn_off_reminder">Изключи напомнянето</string>
+    <string name="calendar_reminder_hint">Ще го видиш в Начало в деня на излизането му.</string>
+    <string name="calendar_due_title">Излязоха нови епизоди</string>
+    <string name="calendar_due_subtitle">От сериалите, за които поиска напомняне</string>
+    <string name="calendar_due_today">Излиза днес</string>
+    <string name="calendar_due_since">Излязъл от %s</string>
+    <string name="calendar_due_dismiss">Откажи</string>
+    <string name="beta_poster_colour_mesh_title">Цветна мрежа зад детайлите</string>
+    <string name="beta_poster_colour_mesh_subtitle">Оцветява панела с детайли в Търсене и Жанрове.</string>
+</resources>

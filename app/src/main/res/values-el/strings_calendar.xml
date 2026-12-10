@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_calendar">Ημερολόγιο</string>
+    <string name="calendar_title">Ημερολόγιο</string>
+    <string name="calendar_summary">%1$d με ημερομηνία · %2$d σε παρακολούθηση</string>
+    <string name="calendar_view_list">Λίστα</string>
+    <string name="calendar_view_month">Μήνας</string>
+    <string name="calendar_loading">Έλεγχος των σειρών που ακολουθείτε…</string>
+    <string name="calendar_empty">Δεν υπάρχει ακόμα περιεχόμενο. Οι σειρές στη βιβλιοθήκη σας και αυτές που παρακολουθείτε εμφανίζονται με το επόμενο επεισόδιό τους.</string>
+    <string name="calendar_group_today">Σήμερα</string>
+    <string name="calendar_group_week">Αυτή την εβδομάδα</string>
+    <string name="calendar_group_later">Αργότερα</string>
+    <string name="calendar_group_no_date">Χωρίς ανακοινωμένη ημερομηνία</string>
+    <string name="calendar_today">Σήμερα</string>
+    <string name="calendar_tomorrow">Αύριο</string>
+    <plurals name="calendar_in_days">
+        <item quantity="one">σε %d ημέρα</item>
+        <item quantity="other">σε %d ημέρες</item>
+    </plurals>
+    <plurals name="calendar_in_weeks">
+        <item quantity="one">σε %d εβδομάδα</item>
+        <item quantity="other">σε %d εβδομάδες</item>
+    </plurals>
+    <plurals name="calendar_in_months">
+        <item quantity="one">σε %d μήνα</item>
+        <item quantity="other">σε %d μήνες</item>
+    </plurals>
+    <string name="calendar_episode_code">S%1$d E%2$d</string>
+    <string name="calendar_last_episode">Τελευταίο επεισόδιο %s</string>
+    <string name="calendar_no_date">Χωρίς ημερομηνία</string>
+    <string name="calendar_minutes">%d λεπ.</string>
+    <plurals name="calendar_seasons">
+        <item quantity="one">%d κύκλος</item>
+        <item quantity="other">%d κύκλοι</item>
+    </plurals>
+    <plurals name="calendar_day_episodes">
+        <item quantity="one">%d επεισόδιο</item>
+        <item quantity="other">%d επεισόδια</item>
+    </plurals>
+    <string name="calendar_nothing_this_day">Καμία προβολή αυτή την ημέρα</string>
+    <string name="calendar_marker_series_premiere">Πρεμιέρα σειράς</string>
+    <string name="calendar_marker_season_premiere">Πρεμιέρα κύκλου</string>
+    <string name="calendar_marker_finale">Φινάλε κύκλου</string>
+    <string name="calendar_marker_mid_season">Φινάλε μέσου κύκλου</string>
+    <string name="calendar_open_show">Άνοιγμα σειράς</string>
+    <string name="calendar_remind_me">Υπενθύμιση</string>
+    <string name="calendar_reminder_on">Υπενθύμιση ενεργή</string>
+    <string name="calendar_turn_off_reminder">Απενεργοποίηση υπενθύμισης</string>
+    <string name="calendar_reminder_hint">Θα το δείτε στην Αρχική την ημέρα που θα κυκλοφορήσει.</string>
+    <string name="calendar_due_title">Κυκλοφόρησαν νέα επεισόδια</string>
+    <string name="calendar_due_subtitle">Από σειρές για τις οποίες ζητήσατε υπενθύμιση</string>
+    <string name="calendar_due_today">Κυκλοφορεί σήμερα</string>
+    <string name="calendar_due_since">Κυκλοφορεί από %s</string>
+    <string name="calendar_due_dismiss">Απόρριψη</string>
+    <string name="beta_poster_colour_mesh_title">Χρωματικό πλέγμα πίσω από τις λεπτομέρειες</string>
+    <string name="beta_poster_colour_mesh_subtitle">Χρωματίζει το πάνελ λεπτομερειών στην Αναζήτηση και στα Είδη.</string>
+</resources>

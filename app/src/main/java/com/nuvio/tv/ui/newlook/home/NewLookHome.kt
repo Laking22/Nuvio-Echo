@@ -2,6 +2,8 @@
 
 package com.nuvio.tv.ui.newlook.home
 
+import com.nuvio.tv.ui.newlook.forLayout
+import com.nuvio.tv.ui.newlook.isRtlLayout
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -357,6 +359,7 @@ internal fun NewLookHomeContent(
         com.nuvio.tv.data.local.HomeColorThemeSettings(),
     onSaveHomeTheme: (String, String) -> Unit = { _, _ -> }
 ) {
+    val rtl = isRtlLayout()
     val context = LocalContext.current
     val chrome = LocalNewLookChrome.current
     val menuOnTop = chrome?.menuOnTop == true
@@ -410,7 +413,8 @@ internal fun NewLookHomeContent(
         topMovies = stringResource(R.string.home_row_top_movies_today),
         topShows = stringResource(R.string.home_row_top_shows_today),
         movie = stringResource(R.string.home_type_movie),
-        show = stringResource(R.string.home_type_show)
+        show = stringResource(R.string.home_type_show),
+        smartThemes = rememberSmartThemeNames()
     )
     // Smart Highlights: rebuilt when the Enrichment level changes, renamed or something is blocked (a block refills
     // the gap).
@@ -921,7 +925,7 @@ internal fun NewLookHomeContent(
                 if (event.type != KeyEventType.KeyDown) return@onPreviewKeyEvent false
                 if (chrome?.topBarFocused == true || cwOptions != null) return@onPreviewKeyEvent false
                 if (heroHasFocus) {
-                    when (event.key) {
+                    when (event.key.forLayout(rtl)) {
                         Key.DirectionLeft -> {
                             if (heroButton == 1) tryFocus(watchFocus) else {
                                 nextSlide(-1)
@@ -952,15 +956,15 @@ internal fun NewLookHomeContent(
                     val col = row?.let { cols[it.key] } ?: 0
                     // A grand card's two pills: Right lights More Info before moving on, Left lights Watch Now.
                     val grand = row?.kind == RowKind.GRAND
-                    if (grand && event.key == Key.DirectionRight && grandButton == 0) {
+                    if (grand && event.key.forLayout(rtl) == Key.DirectionRight && grandButton == 0) {
                         grandButton = 1
                         return@onPreviewKeyEvent true
                     }
-                    if (grand && event.key == Key.DirectionLeft && grandButton == 1) {
+                    if (grand && event.key.forLayout(rtl) == Key.DirectionLeft && grandButton == 1) {
                         grandButton = 0
                         return@onPreviewKeyEvent true
                     }
-                    when (event.key) {
+                    when (event.key.forLayout(rtl)) {
                         Key.DirectionDown -> {
                             if (index in 0 until rows.lastIndex) focusRow(index + 1)
                             true
@@ -1760,7 +1764,7 @@ private fun RowMeta(row: NewLookRow, item: ModernCarouselItem, details: NewLookD
             type = stringResource(if (isSeries) R.string.home_type_show else R.string.home_type_movie),
             genres = genres,
             year = yearOf(preview.yearText) ?: yearOf(meta?.released) ?: yearOf(details?.year),
-            runtime = preview.runtimeText ?: formatRuntime(details?.runtimeMinutes),
+            runtime = preview.runtimeText ?: formatRuntime(details?.runtimeMinutes, com.nuvio.tv.ui.util.rememberRuntimeUnits()),
             rating = rating,
             ratingIsImdb = ratingIsImdb
         )

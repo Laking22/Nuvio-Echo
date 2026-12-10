@@ -148,4 +148,41 @@
     <string name="layout_highlight_card_size">Highlight card size</string>
     <string name="layout_highlight_card_size_sub">Highlighted rows\' cards, sized on their own instead of following the poster width.</string>
     <string name="layout_highlight_card_size_value">%1$d%%</string>
+    <!-- Smart Highlight theme names (core/home/smart/SmartHighlightCatalog.kt), by theme id -->
+    <string name="smart_theme_butler_did_it">The Butler Did It</string>
+    <string name="smart_theme_tear_jerker">Tear Jerker</string>
+    <string name="smart_theme_grab_the_tissues">Grab the Tissues</string>
+    <string name="smart_theme_back_to_back_action">Back-to-Back Action</string>
+    <string name="smart_theme_short_watches">Short Watches</string>
+    <string name="smart_theme_back_in_blood">Back in Blood: Revenge</string>
+    <string name="smart_theme_zero_to_hero">Zero to Hero</string>
+    <string name="smart_theme_hero_to_zero">Hero to Zero</string>
+    <string name="smart_theme_enemies_to_lovers">Enemies to Lovers</string>
+    <string name="smart_theme_love_triangle">Love Triangle</string>
+    <string name="smart_theme_heist_night">Heist Night</string>
+    <string name="smart_theme_didnt_see_that_coming">Didn\'t See That Coming</string>
+    <string name="smart_theme_feel_good">Feel-Good Picks</string>
+    <string name="smart_theme_mind_benders">Mind Benders</string>
+    <string name="smart_theme_time_loop">Stuck in a Time Loop</string>
+    <string name="smart_theme_edge_of_your_seat">Edge of Your Seat</string>
+    <string name="smart_theme_laugh_out_loud">Laugh Out Loud</string>
+    <string name="smart_theme_true_story">Based on a True Story</string>
+    <string name="smart_theme_coming_of_age">Coming of Age</string>
+    <string name="smart_theme_survival_mode">Survival Mode</string>
+    <string name="smart_theme_lost_in_space">Lost in Space</string>
+    <string name="smart_theme_road_trip">Road Trip</string>
+    <string name="smart_theme_bump_in_the_night">Things That Go Bump in the Night</string>
+    <string name="smart_theme_grown_up_animation">Animation for Grown-Ups</string>
+    <string name="smart_theme_binge_weekend">Binge It This Weekend</string>
+    <string name="smart_theme_timeless_classics">Timeless Classics</string>
+    <string name="smart_theme_hidden_gems">Hidden Gems</string>
+    <string name="smart_theme_order_in_the_court">Order in the Court</string>
+    <string name="smart_theme_spy_games">Spy Games</string>
+    <string name="smart_theme_found_family">Found Family</string>
+    <!-- A runtime, short: 1h 52m -->
+    <string name="runtime_hours_minutes">%1$dh %2$dm</string>
+    <string name="runtime_hours">%1$dh</string>
+    <string name="runtime_minutes_short">%1$dm</string>
+    <!-- A runtime in minutes: 95 min -->
+    <string name="runtime_minutes">%1$d min</string>
 </resources>

@@ -5,6 +5,7 @@
 
 package com.nuvio.tv.ui.screens.player
 
+import com.nuvio.tv.ui.util.runtimeUnits
 import android.view.KeyEvent as AndroidKeyEvent
 import androidx.annotation.RawRes
 import androidx.compose.animation.AnimatedContent
@@ -864,6 +865,6 @@ private fun PostPlayRecommendation.metadataLine(context: android.content.Context
             ?.joinToString(" • ")
             ?.let(::add)
         releaseInfo?.takeIf { it.isNotBlank() }?.let(::add)
-        formatHeroRuntime(runtime)?.takeIf { it.isNotBlank() }?.let(::add)
+        formatHeroRuntime(runtime, context.resources.runtimeUnits())?.takeIf { it.isNotBlank() }?.let(::add)
     }.joinToString("  •  ")
 }

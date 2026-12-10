@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nd_rate_like">J’aime</string>
+    <string name="nd_rate_love">J’adore !</string>
+    <string name="nd_rate_dislike">Pas pour moi</string>
+    <string name="nd_rate_saved">%1$s ✓</string>
+    <string name="nd_watchlist_add">Ajouter à la liste de suivi</string>
+    <string name="nd_watchlist_on">Dans votre liste de suivi</string>
+    <string name="nd_mark_watched">Marquer comme vu</string>
+    <string name="nd_watched">Vu</string>
+    <string name="nd_play">Regarder</string>
+    <string name="nd_menu_episodes">Épisodes</string>
+    <string name="nd_menu_cast">Distribution et équipe</string>
+    <string name="nd_menu_trailer">Voir la bande-annonce</string>
+    <string name="nd_menu_random">Épisode aléatoire</string>
+    <plurals name="nd_seasons_count">
+        <item quantity="one">%d saison</item>
+        <item quantity="other">%d saisons</item>
+    </plurals>
+    <plurals name="nd_seasons_title">
+        <item quantity="one">%d saison</item>
+        <item quantity="other">%d saisons</item>
+    </plurals>
+    <string name="nd_credit_cast">Distribution :</string>
+    <string name="nd_credit_creator">Créateur :</string>
+    <string name="nd_credit_creators">Créateurs :</string>
+    <string name="nd_credit_director">Réalisateur :</string>
+    <string name="nd_fact_genres">Genres</string>
+    <string name="nd_fact_starring">Avec</string>
+    <string name="nd_fact_created_by">Créé par</string>
+    <string name="nd_fact_director">Réalisateur</string>
+    <string name="nd_fact_seasons">Saisons</string>
+    <string name="nd_fact_seasons_value">%1$s · %2$d épisodes</string>
+    <string name="nd_fact_status">Statut</string>
+    <string name="nd_fact_runtime">Durée</string>
+    <string name="nd_fact_episode_length">Durée d’un épisode</string>
+    <string name="nd_fact_released">Sortie</string>
+    <string name="nd_fact_rated">Classification</string>
+    <string name="nd_fact_language">Langue originale</string>
+    <string name="nd_fact_country">Pays d’origine</string>
+    <string name="nd_row_similar">Titres similaires</string>
+    <string name="nd_row_reviews">Avis</string>
+    <string name="nd_menu_similar">Titres similaires</string>
+    <string name="nd_menu_reviews">Avis</string>
+    <string name="nd_panel_similar_like">Comme %1$s</string>
+    <plurals name="nd_panel_reviews_count">
+        <item quantity="one">%d avis</item>
+        <item quantity="other">%d avis</item>
+    </plurals>
+    <string name="nd_panel_reviews_hint">OK ouvre l’avis complet</string>
+    <string name="nd_reviews_loading">Chargement des avis…</string>
+    <string name="nd_reviews_empty">Aucun avis pour l’instant.</string>
+    <string name="nd_review_score">%1$d/10</string>
+    <string name="nd_review_source_tmdb">TMDB</string>
+    <string name="nd_panel_seasons_episodes">%1$s · %2$d épisodes</string>
+    <string name="nd_panel_season">Saison %1$d</string>
+    <string name="nd_panel_specials">Épisodes spéciaux</string>
+    <plurals name="nd_panel_episodes_count">
+        <item quantity="one">%d épisode</item>
+        <item quantity="other">%d épisodes</item>
+    </plurals>
+    <string name="nd_panel_hold_hint">Maintenez OK sur un épisode pour en savoir plus</string>
+    <string name="nd_panel_episode_tag">É%1$02d</string>
+    <string name="nd_panel_minutes">%1$d min</string>
+    <string name="nd_hold_play">Regarder</string>
+    <string name="nd_hold_liked">Aimé</string>
+    <string name="nd_hold_loved">Adoré</string>
+    <string name="nd_hold_not_for_me">Pas pour moi</string>
+    <string name="nd_hold_reviews">Avis</string>
+    <string name="nd_episode_reviews_title">Avis · É%1$02d %2$s</string>
+    <string name="nd_episode_reviews_back">Retour pour revenir</string>
+    <string name="nd_episode_reviews_empty">Aucun avis pour cet épisode pour l’instant. Les avis d’épisodes viennent de Trakt, ils s’affichent donc quand vous êtes connecté à Trakt.</string>
+    <string name="nd_panel_cast_crew">Distribution et équipe</string>
+    <string name="nd_panel_cast">Distribution</string>
+    <string name="nd_panel_crew">Équipe</string>
+    <string name="nd_panel_network">Chaîne</string>
+    <string name="nd_panel_production">Production</string>
+    <string name="nd_panel_cast_counts">%1$d acteurs · %2$d techniciens</string>
+    <string name="nd_panel_no_cast">Aucune distribution indiquée.</string>
+    <string name="nd_remind_me">Me le rappeler</string>
+    <string name="nd_reminder_on">Rappel activé</string>
+    <string name="nd_coming">Bientôt : %1$s</string>
+    <string name="nd_episode_code">S%1$d E%2$d</string>
+    <string name="nd_reminder_movie_text">%1$s est sorti. Vous aviez demandé un rappel.</string>
+    <string name="nd_panel_trailers">Bandes-annonces</string>
+    <plurals name="nd_panel_videos_count">
+        <item quantity="one">%d vidéo</item>
+        <item quantity="other">%d vidéos</item>
+    </plurals>
+    <string name="nd_trailer_untitled">Bande-annonce</string>
+</resources>

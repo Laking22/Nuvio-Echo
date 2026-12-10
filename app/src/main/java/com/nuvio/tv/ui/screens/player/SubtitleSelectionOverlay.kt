@@ -1141,7 +1141,7 @@ private fun buildSubtitleLanguageRailItems(
         .map { (key, count) ->
             SubtitleLanguageRailItem(
                 key = key,
-                label = subtitleLanguageLabel(key, unknownLabel),
+                label = subtitleLanguageLabel(key, noneLabel, unknownLabel),
                 count = count
             )
         }
@@ -1327,9 +1327,9 @@ private fun normalizeOverlayLanguageKeyForTrack(track: TrackInfo): String {
     }
 }
 
-private fun subtitleLanguageLabel(key: String, unknownLabel: String): String {
+private fun subtitleLanguageLabel(key: String, noneLabel: String, unknownLabel: String): String {
     return when (key) {
-        SubtitleOffLanguageKey -> Subtitle.languageCodeToName("none")
+        SubtitleOffLanguageKey -> noneLabel
         SubtitleUnknownLanguageKey -> unknownLabel
         else -> Subtitle.languageCodeToName(key)
     }

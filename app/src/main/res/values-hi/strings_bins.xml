@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bins_tab">बिन</string>
+    <string name="bins_default_name">सेव किए</string>
+    <string name="bins_sort">क्रम</string>
+    <string name="bins_sort_recent">हाल में देखे</string>
+    <string name="bins_sort_custom">कस्टम क्रम</string>
+    <string name="bins_custom_order">कस्टम क्रम</string>
+    <string name="bins_custom_order_done">हो गया</string>
+    <string name="bins_create">बिन बनाएँ</string>
+    <string name="bins_refresh">रीफ़्रेश</string>
+    <string name="bins_name_title">इस बिन का नाम रखें</string>
+    <string name="bins_rename_title">बिन का नाम बदलें</string>
+    <string name="bins_name_hint">जैसे हॉरर बिंज</string>
+    <string name="bins_create_button">बनाएँ</string>
+    <string name="bins_name_blank">पहले बिन का नाम लिखें।</string>
+    <string name="bins_name_taken">आपके पास “%1$s” नाम का बिन पहले से है।</string>
+    <string name="bins_created">“%1$s” बनाया गया</string>
+    <string name="bins_deleted">“%1$s” हटाया गया</string>
+    <string name="bins_starred">“%1$s” अब आपका डिफ़ॉल्ट बिन है</string>
+    <string name="bins_unstarred">कोई डिफ़ॉल्ट बिन नहीं। बिन बटन पूछेगा कि टाइटल कहाँ जाएँ</string>
+    <string name="bins_custom_order_saved">कस्टम क्रम सेव हुआ</string>
+    <string name="bins_reorder_hint_bins">एक बिन चुनें, फिर बदलने के लिए दूसरा चुनें</string>
+    <string name="bins_reorder_hint_titles">एक टाइटल चुनें, फिर बदलने के लिए दूसरा चुनें</string>
+    <string name="bins_reorder_pick_bin">हिलाने के लिए बिन चुनें · हो जाने पर वापस</string>
+    <string name="bins_reorder_pick_title">हिलाने के लिए टाइटल चुनें · हो जाने पर वापस</string>
+    <string name="bins_reorder_place">अब चुनें कहाँ रखना है · रद्द करने के लिए वापस</string>
+    <plurals name="bins_title_count">
+        <item quantity="one">%d टाइटल</item>
+        <item quantity="other">%d टाइटल</item>
+    </plurals>
+    <string name="bins_empty_label">खाली</string>
+    <string name="bins_viewed">देखा गया %1$s</string>
+    <string name="bins_not_viewed">अभी खोला नहीं गया</string>
+    <string name="bins_default_label">डिफ़ॉल्ट बिन</string>
+    <string name="bins_star_cd">डिफ़ॉल्ट बिन स्टार</string>
+    <string name="bins_empty_title">अभी कोई बिन नहीं</string>
+</resources>

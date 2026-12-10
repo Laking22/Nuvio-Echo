@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_calendar">Kalendar</string>
+    <string name="calendar_title">Kalendar</string>
+    <string name="calendar_summary">%1$d s datumom · %2$d praćeno</string>
+    <string name="calendar_view_list">Lista</string>
+    <string name="calendar_view_month">Mjesec</string>
+    <string name="calendar_loading">Provjera serija koje pratiš…</string>
+    <string name="calendar_empty">Još nema ničega. Serije iz tvoje biblioteke i serije koje gledaš pojavljuju se sa svojom sljedećom epizodom.</string>
+    <string name="calendar_group_today">Danas</string>
+    <string name="calendar_group_week">Ove sedmice</string>
+    <string name="calendar_group_later">Kasnije</string>
+    <string name="calendar_group_no_date">Datum nije objavljen</string>
+    <string name="calendar_today">Danas</string>
+    <string name="calendar_tomorrow">Sutra</string>
+    <plurals name="calendar_in_days">
+        <item quantity="one">za %d dan</item>
+        <item quantity="few">za %d dana</item>
+        <item quantity="other">za %d dana</item>
+    </plurals>
+    <plurals name="calendar_in_weeks">
+        <item quantity="one">za %d sedmicu</item>
+        <item quantity="few">za %d sedmice</item>
+        <item quantity="other">za %d sedmica</item>
+    </plurals>
+    <plurals name="calendar_in_months">
+        <item quantity="one">za %d mjesec</item>
+        <item quantity="few">za %d mjeseca</item>
+        <item quantity="other">za %d mjeseci</item>
+    </plurals>
+    <string name="calendar_episode_code">S%1$d E%2$d</string>
+    <string name="calendar_last_episode">Zadnja epizoda %s</string>
+    <string name="calendar_no_date">Još nema datuma</string>
+    <string name="calendar_minutes">%d min</string>
+    <plurals name="calendar_seasons">
+        <item quantity="one">%d sezona</item>
+        <item quantity="few">%d sezone</item>
+        <item quantity="other">%d sezona</item>
+    </plurals>
+    <plurals name="calendar_day_episodes">
+        <item quantity="one">%d epizoda</item>
+        <item quantity="few">%d epizode</item>
+        <item quantity="other">%d epizoda</item>
+    </plurals>
+    <string name="calendar_nothing_this_day">Ovaj dan se ništa ne emituje</string>
+    <string name="calendar_marker_series_premiere">Premijera serije</string>
+    <string name="calendar_marker_season_premiere">Premijera sezone</string>
+    <string name="calendar_marker_finale">Finale sezone</string>
+    <string name="calendar_marker_mid_season">Finale sredine sezone</string>
+    <string name="calendar_open_show">Otvori seriju</string>
+    <string name="calendar_remind_me">Podsjeti me</string>
+    <string name="calendar_reminder_on">Podsjetnik uključen</string>
+    <string name="calendar_turn_off_reminder">Isključi podsjetnik</string>
+    <string name="calendar_reminder_hint">Vidjet ćeš ga na Početnoj na dan izlaska.</string>
+    <string name="calendar_due_title">Izašle su nove epizode</string>
+    <string name="calendar_due_subtitle">Iz serija za koje si tražio podsjetnik</string>
+    <string name="calendar_due_today">Izlazi danas</string>
+    <string name="calendar_due_since">Izašlo %s</string>
+    <string name="calendar_due_dismiss">Odbaci</string>
+    <string name="beta_poster_colour_mesh_title">Mreža boja iza detalja</string>
+    <string name="beta_poster_colour_mesh_subtitle">Boji panel detalja u Pretrazi i Žanrovima.</string>
+</resources>

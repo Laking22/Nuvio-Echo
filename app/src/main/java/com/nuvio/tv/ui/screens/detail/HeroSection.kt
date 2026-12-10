@@ -642,7 +642,8 @@ private fun MetaInfoRow(
             .take(MAX_VISIBLE_HERO_GENRES)
             .joinToString(" • ") { localizedGenreLabel(context, it) }
     }
-    val runtimeText = remember(meta.runtime) { meta.runtime?.let { formatRuntime(it) } }
+    val runtimeUnits = com.nuvio.tv.ui.util.rememberRuntimeUnits()
+    val runtimeText = remember(meta.runtime, runtimeUnits) { meta.runtime?.let { formatRuntime(it, runtimeUnits) } }
     val yearText = remember(meta.releaseInfo, meta.released, meta.type, showFullReleaseDate) {
         if (showFullReleaseDate && meta.type == ContentType.MOVIE) {
             meta.released
@@ -911,17 +912,17 @@ internal fun formatYearRange(releaseInfo: String?): String? {
  * every branch below could reach the end with a total of zero and render a literal "0m" in the
  * metadata row. The caller already drops a null.
  */
-internal fun formatRuntime(runtime: String): String? {
+internal fun formatRuntime(
+    runtime: String,
+    units: com.nuvio.tv.ui.util.RuntimeUnits = com.nuvio.tv.ui.util.RuntimeUnits.English
+): String? {
     val trimmed = runtime.trim()
     // Already in "Xh Ym" or "Xh" format
     if (trimmed.contains('h') || trimmed.contains('m')) {
         val hours = Regex("(\\d+)\\s*h").find(trimmed)?.groupValues?.get(1)?.toIntOrNull() ?: 0
         val mins = Regex("(\\d+)\\s*m").find(trimmed)?.groupValues?.get(1)?.toIntOrNull() ?: 0
         val total = hours * 60 + mins
-        if (total > 0) return if (total >= 60) {
-            val h = total / 60; val m = total % 60
-            if (m > 0) "${h}h ${m}m" else "${h}h"
-        } else "${total}m"
+        if (total > 0) return units.format(total)
     }
     // "H:MM" or "HH:MM" format
     if (trimmed.contains(':')) {
@@ -929,21 +930,12 @@ internal fun formatRuntime(runtime: String): String? {
         val hours = parts.getOrNull(0)?.toIntOrNull() ?: 0
         val mins = parts.getOrNull(1)?.toIntOrNull() ?: 0
         val total = hours * 60 + mins
-        if (total > 0) return if (total >= 60) {
-            val m = total % 60
-            if (m > 0) "${hours}h ${m}m" else "${hours}h"
-        } else "${total}m"
+        if (total > 0) return units.format(total)
     }
     // Plain number (minutes)
     val minutes = trimmed.filter { it.isDigit() }.toIntOrNull() ?: return runtime
     if (minutes <= 0) return null
-    return if (minutes >= 60) {
-        val hours = minutes / 60
-        val mins = minutes % 60
-        if (mins > 0) "${hours}h ${mins}m" else "${hours}h"
-    } else {
-        "${minutes}m"
-    }
+    return units.format(minutes)
 }
 
 @Composable
